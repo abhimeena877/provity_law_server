@@ -10,6 +10,13 @@ export function errorHandler(err: unknown, _req: Request, res: Response, _next: 
   if (err instanceof ApiError) {
     return res.status(err.statusCode).json({ success: false, message: err.message });
   }
+  if (
+    err instanceof SyntaxError &&
+    "status" in err &&
+    (err as { status?: number }).status === 400
+  ) {
+    return res.status(400).json({ success: false, message: "Invalid JSON request body" });
+  }
   logger.error(err);
   res.status(500).json({ success: false, message: "Internal server error" });
 }
