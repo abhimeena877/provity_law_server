@@ -97,7 +97,7 @@ async function sendFirmEmail(
   const html = `
     <div style="font-family: Arial, sans-serif; color: #0F1B2D; line-height: 1.6; max-width: 640px;">
       <div style="background: #0B1F3A; color: #ffffff; padding: 20px 24px; border-bottom: 3px solid #B8963E;">
-        <p style="margin: 0; font-size: 11px; letter-spacing: 0.16em; color: #B8963E; text-transform: uppercase;">PROVITY Law Chamber</p>
+        <p style="margin: 0; font-size: 11px; letter-spacing: 0.16em; color: #B8963E; text-transform: uppercase;">PROBITY Law Chamber</p>
         <h1 style="margin: 8px 0 0; font-size: 20px; font-weight: 600;">New Consultation Request</h1>
       </div>
       <div style="padding: 24px; border: 1px solid #E2E7F0; border-top: none;">
@@ -147,11 +147,11 @@ async function sendClientEmail(
     };
   }
 
-  const subject = `Consultation Request Received — ${payload.referenceId} | PROVITY Law Chamber`;
+  const subject = `Consultation Request Received — ${payload.referenceId} | PROBITY Law Chamber`;
   const text = [
     `Dear ${payload.name},`,
     "",
-    "Thank you for contacting PROVITY Law Chamber. We have received your consultation request.",
+    "Thank you for contacting PROBITY Law Chamber. We have received your consultation request.",
     "",
     `Reference ID: ${payload.referenceId}`,
     `Practice Area: ${payload.practiceArea}`,
@@ -162,18 +162,18 @@ async function sendClientEmail(
     "Please note: Submitting a consultation request does not create an advocate-client relationship. Please do not share confidential documents by email unless requested by our office.",
     "",
     "Regards,",
-    "PROVITY Law Chamber",
+    "PROBITY Law Chamber",
   ].join("\n");
 
   const html = `
     <div style="font-family: Arial, sans-serif; color: #0F1B2D; line-height: 1.6; max-width: 640px;">
       <div style="background: #0B1F3A; color: #ffffff; padding: 20px 24px; border-bottom: 3px solid #B8963E;">
-        <p style="margin: 0; font-size: 11px; letter-spacing: 0.16em; color: #B8963E; text-transform: uppercase;">PROVITY Law Chamber</p>
+        <p style="margin: 0; font-size: 11px; letter-spacing: 0.16em; color: #B8963E; text-transform: uppercase;">PROBITY Law Chamber</p>
         <h1 style="margin: 8px 0 0; font-size: 20px; font-weight: 600;">Consultation Request Received</h1>
       </div>
       <div style="padding: 24px; border: 1px solid #E2E7F0; border-top: none;">
         <p style="margin-top: 0;">Dear ${escapeHtml(payload.name)},</p>
-        <p>Thank you for contacting PROVITY Law Chamber. We have received your consultation request with the details below:</p>
+        <p>Thank you for contacting PROBITY Law Chamber. We have received your consultation request with the details below:</p>
         <div style="background: #EEF1F6; padding: 14px 16px; border-left: 3px solid #B8963E; margin: 18px 0;">
           <p style="margin: 4px 0;"><strong>Reference ID:</strong> ${escapeHtml(payload.referenceId)}</p>
           <p style="margin: 4px 0;"><strong>Practice Area:</strong> ${escapeHtml(payload.practiceArea)}</p>

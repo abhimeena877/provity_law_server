@@ -7,7 +7,7 @@ import { hashPassword } from "../utils/password";
 async function seedAdmin() {
   const email = process.env.ADMIN_EMAIL?.trim().toLowerCase();
   const password = process.env.ADMIN_PASSWORD;
-  const name = process.env.ADMIN_NAME?.trim() || "PROVITY Administrator";
+  const name = process.env.ADMIN_NAME?.trim() || "PROBITY Administrator";
 
   if (!email || !email.includes("@")) {
     throw new Error("ADMIN_EMAIL must be set to a valid email address.");
